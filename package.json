@@ -1,0 +1,59 @@
+{
+  "name": "@tgstack/edge",
+  "version": "0.1.0",
+  "description": "Zero-dependency edge HTTP kit: RFC 9457 problem responses, first-match router, CIDR firewall-as-code, Cloudflare Access JWT, SSRF guard.",
+  "author": {
+    "name": "Keyvan Arasteh",
+    "email": "keyvan.arasteh@live.com"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keyvanarasteh/edge.git"
+  },
+  "homepage": "https://github.com/keyvanarasteh/edge#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "telegram",
+    "tgstack",
+    "typescript",
+    "bun",
+    "cloudflare-workers",
+    "edge"
+  ],
+  "scripts": {
+    "build": "mise run build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/bun": "^1.3.14",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-prettier": "^5.1.3",
+    "prettier": "^3.2.4",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.47.0",
+    "vitest": "^3.2.0"
+  }
+}
