@@ -6,7 +6,7 @@
     "name": "Keyvan Arasteh",
     "email": "keyvan.arasteh@live.com"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -39,7 +39,7 @@
     "edge"
   ],
   "scripts": {
-    "build": "mise run build",
+    "build": "bash .mise/tasks/build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test",
