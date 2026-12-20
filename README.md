@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/edge" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/edge: glowing amber and cyan edge network perimeter shield filtering HTTP request beams through a geometric CIDR lattice and router prism on a deep obsidian #0B0F17 background, clean architectural vector style -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a pure #000000 black background: small crisp eyebrow "EDGE HTTP" above a bold tight-tracked #F5F5F7 SF Pro sans-serif title "@tgstack/edge", and below it a minimalist vector network prism and CIDR shield outline in crisp white hairlines and #0071E3 Apple blue accent, ultra-clean Apple keynote aesthetic -->
 
 # @tgstack/edge
 
